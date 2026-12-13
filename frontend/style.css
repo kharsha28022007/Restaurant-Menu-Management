@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background: #183b32;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+h2 {
+    color: #183b32;
+    text-align: center;
+    margin-top: 0;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #e69b35;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ca8120;
+}
+
+.secondary {
+    background: #555;
+}
+
+.hidden {
+    display: none;
+}
+
+.menu-row {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.menu-row button {
+    width: auto;
+    margin-right: 5px;
+    padding: 8px 12px;
+}
+
+@media (max-width: 480px) {
+    main {
+        width: 94%;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}

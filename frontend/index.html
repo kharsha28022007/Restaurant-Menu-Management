@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Foodie Restaurant</h1>
+        <p>Restaurant Menu Management System</p>
+    </header>
+
+    <main>
+        <section class="card" id="loginSection">
+            <h2>Create Account / Login</h2>
+
+            <form id="loginForm">
+                <input type="text" id="username"
+                       placeholder="Username" required>
+
+                <input type="password" id="password"
+                       placeholder="Password" required>
+
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm Password" required>
+
+                <button type="submit">Login / Create Account</button>
+            </form>
+        </section>
+
+        <section class="card hidden" id="bookingSection">
+            <h2>Book Your Menu</h2>
+
+            <form id="bookingForm">
+                <input type="text" id="customerName"
+                       placeholder="Customer Name" required>
+
+                <label for="category">Menu Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Starter">Starter</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Drinks">Drinks</option>
+                </select>
+
+                <label for="menuItem">Menu Item</label>
+                <select id="menuItem" required>
+                    <option value="">Select Menu Item</option>
+                    <option value="Veg Burger" data-price="120">
+                        Veg Burger - ₹120
+                    </option>
+                    <option value="Pizza" data-price="250">
+                        Pizza - ₹250
+                    </option>
+                    <option value="Biryani" data-price="180">
+                        Biryani - ₹180
+                    </option>
+                    <option value="Ice Cream" data-price="80">
+                        Ice Cream - ₹80
+                    </option>
+                </select>
+
+                <label for="price">Menu Price (₹)</label>
+                <input type="number" id="price"
+                       placeholder="Price" readonly required>
+
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity"
+                       min="1" value="1" required>
+
+                <button type="submit">Book Order</button>
+            </form>
+        </section>
+
+        <section class="card hidden" id="successSection">
+            <h2>✅ Booking Successful!</h2>
+            <p id="successMessage"></p>
+            <button id="newOrder">Book Another Order</button>
+            <button id="logout" class="secondary">Logout</button>
+        </section>
+
+        <section class="card hidden" id="adminSection">
+            <h2>Manage Menu (CRUD)</h2>
+            <form id="addMenuForm">
+                <input id="newItemName" placeholder="Item Name" required>
+                <input id="newItemCategory" placeholder="Category" required>
+                <input id="newItemPrice" type="number" min="1"
+                       placeholder="Price" required>
+                <button type="submit">Add Menu Item</button>
+            </form>
+            <div id="menuList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
